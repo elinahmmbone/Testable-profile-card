@@ -1,67 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Frontend Wizards — Profile Card</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Wizards — Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-pVnbWfIef5uhp0R4C6soE3Z1g4A07tYAlH5rq6V1JeDy3yGp3Omc+Wz8RMC5Z0f5H9dLxvZ9N4T4IJrCdeC5xg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
 </head>
+
 <body>
-  <main>
-    <!-- 🌟 Profile Card -->
-    <article data-testid="test-profile-card" class="profile-card">
+    <main>
+        <!-- 🌟 Profile Card -->
+        <article data-testid="test-profile-card" class="profile-card">
 
-      <figure class="avatar">
-        <img 
-          src="https://i.pravatar.cc/150?img=5" 
-          alt="Profile picture of Elinah Mmbone" 
-          data-testid="test-user-avatar"
-        />
-      </figure>
+            <figure class="avatar">
+                <img src="myprofile.jpg" alt="Profile picture of Elinah Mmbone"
+                    data-testid="test-user-avatar" />
+            </figure>
 
-      <div class="info">
-        <header>
-          <h2 data-testid="test-user-name">Elinah Mmbone</h2>
-        </header>
+            <div class="info">
+                <header>
+                    <h2 data-testid="test-user-name">Elinah Mmbone</h2>
+                </header>
 
-        <p data-testid="test-user-bio">
-          Passionate frontend developer learning HTML, CSS, and JavaScript to build beautiful, accessible web experiences.
-        </p>
+                <p data-testid="test-user-bio">
+                    Passionate frontend developer learning HTML, CSS, and JavaScript to build beautiful, accessible web
+                    experiences.
+                </p>
 
-        <p class="time">
-          Current time (ms): 
-          <span id="time" data-testid="test-user-time"></span>
-        </p>
+                <p class="time">
+                    Current time (ms):
+                    <span id="time" data-testid="test-user-time"></span>
+                </p>
+                <nav data-testid="test-user-social-links" class="social-icons">
+                    <ul>
+                        <li>
+                            <a href="https://x.com/Elinah_mmbone" target="_blank" rel="noopener noreferrer"
+                                data-testid="test-user-social-twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/elinah254" target="_blank" rel="noopener noreferrer"
+                                data-testid="test-user-social-github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/elinah-mmbone-8369b0296/" target="_blank"
+                                rel="noopener noreferrer" data-testid="test-user-social-linkedin">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
 
-        <nav data-testid="test-user-social-links">
-          <ul>
-            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
-            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
-            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
-          </ul>
-        </nav>
 
-        <section>
-          <h3>Hobbies</h3>
-          <ul data-testid="test-user-hobbies">
-            <li>Coding</li>
-            <li>Design</li>
-            <li>Reading Tech Blogs</li>
-          </ul>
-        </section>
 
-        <section>
-          <h3>Dislikes</h3>
-          <ul data-testid="test-user-dislikes">
-            <li>Procrastination</li>
-            <li>Messy Code</li>
-            <li>Unresponsive Layouts</li>
-          </ul>
-        </section>
-      </div>
-    </article>
-  </main>
+                <section>
+                    <h3>Hobbies</h3>
+                    <ul data-testid="test-user-hobbies">
+                        <li>Coding</li>
+                        <li>Design</li>
+                        <li>Reading Tech Blogs</li>
+                    </ul>
+                </section>
 
-  <script src="script.js"></script>
+                <section>
+                    <h3>Dislikes</h3>
+                    <ul data-testid="test-user-dislikes">
+                        <li>Procrastination</li>
+                        <li>Messy Code</li>
+                        <li>Unresponsive Layouts</li>
+                    </ul>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
 </body>
+
 </html>

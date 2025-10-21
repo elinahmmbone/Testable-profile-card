@@ -111,3 +111,33 @@ ul {
     justify-content: flex-start;
   }
 }
+
+
+.social-icons ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  font-size: 1.5rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0077b5; /* LinkedIn blue as default hover color */
+}
+
+
+.social-icons i {
+  font-size: 1.5rem;
+  color: #6a3cb0;
+  transition: color 0.3s ease;
+}
+
+.social-icons i:hover {
+  color: #4b1f89;
+}

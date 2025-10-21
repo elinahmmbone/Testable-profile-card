@@ -5,6 +5,8 @@ function updateTime() {
   }
 }
 
-// Initialize and update every second
+// Run once immediately
 updateTime();
+
+// Then update every second
 setInterval(updateTime, 1000);
